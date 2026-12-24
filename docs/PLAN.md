@@ -1,5 +1,7 @@
 # Plan — Godot → Xbox (2026-12-23)
 
+**Update:** console is already in **Developer Mode**; on-site testing starts **next week**.
+
 ## Recommendation (order of work)
 1. **Route A first (Xbox on PC, official GDK sample)** — lowest risk, official code, can be tested on
    the commander's Windows PC via the Xbox app/GDK; validates Godot→GDK toolchain, input, packaging.

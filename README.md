@@ -23,7 +23,20 @@ Console Godot requires ID@Xbox + console SDK/middleware (see https://godotengine
 - Issues: use GitHub issues for each blocker/decision (dev account, GDK version, sample build, UWP experiment)
 
 ## Current state (2026-12-23)
+- **Commander's Xbox is already in Developer Mode** — console testing can start **next week**.
 - Repo created; plan + checklists written. No console build yet — next actions are in `docs/PLAN.md`.
+
+### Immediate plan for next week (console is in Dev Mode)
+1. **UWP smoke deploy** (non-Godot): minimal Visual Studio UWP blank app → pair PC with the console
+   (Device Portal / Visual Studio deploy) → launch from Dev Home, verify gamepad. Proves account +
+   network + Dev Home before touching Godot.
+2. **Godot UWP experiment**: tiny Godot scene (sprite + gamepad + quit) → test community UWP build or
+   HTML5-in-UWP WebView wrapper → deploy → measure startup/gamepad. Go/no-go for the console pipeline.
+3. **Route A (Xbox on PC, official GDK sample)**: if a Windows PC with Visual Studio + GDK is
+   available, build `microsoft/XBOX-Godot-Sample` with Godot 4.7.1 and validate the official
+   GDK/Xbox-services path (sign-in, GameInput) in parallel.
+4. Record console model, OS version, Dev Home IP, Partner Center device entry in `docs/DEV-MODE-SETUP.md`.
+
 - Fleet build pipeline (art/audio/models) is coming up separately: Christine (2× P100 + P4) for
   reasoning/QA + visual QA; ThinkTank for orchestrator/vision QA; asset creation on the big GPUs.
 
